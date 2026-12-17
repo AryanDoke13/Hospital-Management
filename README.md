@@ -1,7 +1,7 @@
 # 🏥 Hospital Management System
 
 
-A simple and user-friendly **Hospital Management System** developed using Java. This project helps manage essential hospital operations, including doctors, patients, medicines, laboratories, facilities, and hospital workers.
+A simple and user-friendly **Hospital Management System** developed using Java. This project helps manage essential hospital operations, including doctors, patients, medicines, laboratories, facilities, and  hospital workers.
 
 ## 🚀 Features
 
